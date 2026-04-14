@@ -1,0 +1,12 @@
+export type AIModel = 'claude-haiku-4-5-20251001' | 'claude-sonnet-4-6'
+export type AIIntent = 'FAQ' | 'PRODUCT_INFO' | 'ORDER_INTENT' | 'SMALL_TALK' | 'COMPLAINT' | 'HIGH_VALUE'
+export type AIToolType =
+  | 'check_stock'
+  | 'check_order_status'
+  | 'track_shipment'
+  | 'check_shipping_cost'
+  | 'get_product_info'
+  | 'create_order'
+  | 'send_payment_link'
+  | 'create_booking'
+  | 'check_calendar'

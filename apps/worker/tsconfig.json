@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2021",
+    "moduleResolution": "node",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "paths": {
+      "@chatomni/database": ["../../packages/database/src"],
+      "@chatomni/database/*": ["../../packages/database/src/*"],
+      "@chatomni/types": ["../../packages/types/src"],
+      "@chatomni/types/*": ["../../packages/types/src/*"],
+      "@chatomni/utils": ["../../packages/utils/src"],
+      "@chatomni/utils/*": ["../../packages/utils/src/*"],
+      "@chatomni/ai": ["../../packages/ai/src"],
+      "@chatomni/ai/*": ["../../packages/ai/src/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.spec.ts"]
+}

@@ -1,0 +1,4 @@
+export type IntegrationType =
+  | 'XENDIT' | 'BITESHIP' | 'BINDERBYTE'
+  | 'GOOGLE_CALENDAR' | 'GOOGLE_SHEETS' | 'GOOGLE_DRIVE' | 'GMAIL'
+  | 'MIDTRANS' | 'TOKOPEDIA' | 'SHOPEE' | 'LAZADA'
